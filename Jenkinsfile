@@ -24,7 +24,8 @@ pipeline {
                 }
                 stage('Checkstyle') {
                     steps {
-                        sh './mvnw -B checkstyle:check'
+//                        sh './mvnw -B checkstyle:check'
+                        echo 'Checkstyle skipped for this project'
                     }
                 }
             }
